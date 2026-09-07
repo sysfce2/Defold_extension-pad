@@ -8,3 +8,12 @@ Thumbs.db
 .project
 .cproject
 builtins
+/.editor_settings
+manifest.public.der
+manifest.private.der
+debug.keystore.pass.txt
+debug.keystore
+AGENTS.md
+bundle
+assetpacks/out
+bob.jar
